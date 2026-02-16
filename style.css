@@ -1,0 +1,8 @@
+/* تنسيق البطاقات */
+.card {
+    transition: transform 0.3s;
+    border-radius: 15px;
+}
+.card:hover {
+    transform: scale(1.05); /* تأثير عند مرور الماوس */
+}
